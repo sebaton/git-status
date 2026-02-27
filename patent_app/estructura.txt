@@ -1,0 +1,41 @@
+patent_app/
+├── layers/
+│   ├── presentation/
+│   │   ├── app.py
+│   │   └── components/
+│   │       ├── search_panel.py
+│   │       ├── results_panel.py
+│   │       ├── patent_detail_panel.py
+│   │       └── compare_panel.py
+│   │
+│   ├── application/
+│   │   ├── use_cases/
+│   │   │   ├── create_patent.py
+│   │   │   ├── list_patents.py
+│   │   │   ├── extract_patent.py
+│   │   │   └── compare_patents.py
+│   │   └── services/
+│   │       └── extraction_service.py
+│   │
+│   ├── domain/
+│   │   ├── entities/
+│   │   │   ├── patent.py
+│   │   │   └── extraction.py
+│   │   └── repositories/
+│   │       ├── patent_repository.py
+│   │       └── extraction_repository.py
+│   │
+│   └── infrastructure/
+│       ├── database/
+│       │   ├── sqlite_connection.py
+│       │   ├── sqlite_patent_repository.py
+│       │   ├── sqlite_extraction_repository.py
+│       │   └── migrations.py
+│       └── llm/
+│           └── lm_studio_client.py
+│
+├── config.py
+├── dependencies.py
+├── main.py
+└── requirements.txt
+
